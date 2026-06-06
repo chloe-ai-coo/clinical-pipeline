@@ -1,0 +1,25 @@
+# Data Cut Configuration
+# Edit this file to change cut-off date and population rules
+
+cutoff_date: "2025-06-30"
+
+populations:
+  ITT:
+    name: "ITT"
+    rule: "~TRUE"
+    description: "All randomized subjects"
+
+  mITT:
+    name: "mITT"
+    rule: '~TRT01P != "" & !is.na(AVAL01)'
+    description: "Modified ITT: at least one treatment + baseline"
+
+  Safety:
+    name: "Safety"
+    rule: '~TRT01A != ""'
+    description: "All subjects who received at least one treatment"
+
+  PP:
+    name: "PP"
+    rule: '~PPROTFL == "Y"'
+    description: "Per-protocol: fully compliant subjects"

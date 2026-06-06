@@ -1,0 +1,28 @@
+# R
+.Rhistory
+.Rdata
+.Rproj.user
+*.Rproj
+.RData
+.Ruserdata
+
+# targets
+_targets/
+
+# Output
+output/*.xpt
+output/*.zip
+
+# TLF output
+tlfs/*.rtf
+tlfs/*.pdf
+tlfs/*.html
+
+# Reports
+reports/*.pdf
+reports/*.html
+
+# Temp
+*.tmp
+*.log
+.DS_Store

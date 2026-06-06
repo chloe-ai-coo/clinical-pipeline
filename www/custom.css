@@ -1,0 +1,174 @@
+/* =============================================================================
+   Clinical Pipeline — Custom Styles
+   ============================================================================= */
+
+/* Sidebar study info */
+.sidebar-study-info {
+  padding: 10px 15px;
+  background: rgba(0,0,0,0.1);
+  border-radius: 6px;
+  margin: 10px;
+}
+.sidebar-study-info small {
+  display: block;
+  color: #c2c7d0;
+  line-height: 1.6;
+}
+
+/* Pipeline graph */
+.pipeline-graph {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+}
+.pipeline-node {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  border-left: 3px solid #dee2e6;
+  transition: all 0.2s;
+}
+.pipeline-node:hover {
+  background: #e9ecef;
+  border-left-color: #007bff;
+}
+.node-status {
+  font-size: 18px;
+  width: 24px;
+  text-align: center;
+}
+.node-name {
+  font-weight: 600;
+  font-family: monospace;
+  min-width: 80px;
+}
+.node-detail {
+  color: #6c757d;
+  font-size: 13px;
+}
+
+/* Activity log */
+.activity-item {
+  display: flex;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+.activity-time {
+  font-family: monospace;
+  font-size: 12px;
+  color: #6c757d;
+  min-width: 50px;
+}
+.activity-event {
+  font-size: 13px;
+}
+
+/* QC items */
+.qc-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+}
+.qc-item i {
+  margin-right: 8px;
+}
+
+/* Validation items */
+.validation-item {
+  padding: 6px 0;
+  font-size: 13px;
+}
+.validation-item i {
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+/* Lineage graph */
+.lineage-graph {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #e9ecef;
+  overflow-x: auto;
+}
+
+/* TLF preview */
+.tlf-preview {
+  font-family: "Times New Roman", serif;
+  padding: 20px;
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+}
+
+/* Value boxes override */
+.small-box {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.small-box h3 {
+  font-size: 28px;
+  font-weight: 700;
+}
+.small-box p {
+  font-size: 14px;
+}
+
+/* Box styling */
+.box {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  border: none;
+}
+.box-header {
+  border-radius: 8px 8px 0 0;
+}
+
+/* Button styling */
+.btn {
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Table styling */
+.table thead th {
+  border-top: none;
+  font-weight: 600;
+}
+
+/* Teal launcher */
+.teal-launcher {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  color: white;
+}
+.teal-launcher h4 {
+  color: white;
+  margin-top: 15px;
+}
+.teal-launcher p {
+  color: rgba(255,255,255,0.8);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
